@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+/* Header */
+header {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+/* Main Card */
+main {
+    width: 100%;
+    max-width: 650px;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.45);
+}
+
+/* SECTION pertama: form + tombol + */
+main section:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Form jadi 2 kolom */
+form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Input todo */
+#todo-input {
+    flex: 1;
+    min-width: 260px;
+}
+
+/* Input date */
+#todo-date {
+    flex: 1;
+    min-width: 220px;
+}
+
+/* Tombol + dibuat full sejajar, mirip referensi */
+main section:first-child button {
+    width: 100%;
+    height: 42px;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* SECTION tombol delete & filter */
+main section:nth-child(2) {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Filter kiri, Delete kanan */
+main section:nth-child(2) button:nth-child(1) {
+    order: 2; /* Delete jadi kanan */
+    margin-top: 6px; /* Delete turun sedikit */
+}
+
+main section:nth-child(2) button:nth-child(2) {
+    order: 1; /* Filter jadi kiri */
+}
+
+/* Bagian list agak turun */
+main section:nth-child(3) {
+    margin-top: 18px;
+}
+
+/* List Todo */
+#todo-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+#todo-list li {
+    text-align: center;
+    color: #94a3b8;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    max-width: 650px;
+    margin-top: 20px;
+}
